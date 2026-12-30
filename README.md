@@ -8,9 +8,9 @@
 
 ## 下载
 
-- [电脑扩展 ZIP](LittleDogBrowser-Edge.zip)
-- [安卓离线 HTML](LittleDogBrowser-Via.html)
-- [电脑与手机完整安装合集](LittleDogBrowser-ReadyToUse-v1.5.0.zip)
+- [电脑扩展 ZIP，直接下载](LittleDogBrowser-Edge.zip?raw=true)
+- [安卓离线 HTML，直接下载](LittleDogBrowser-Via.html?raw=true)
+- [电脑与手机完整安装合集，直接下载](LittleDogBrowser-ReadyToUse-v1.5.0.zip?raw=true)
 
 ## 特色
 - 36 张不同状态的艾玛插画，按东八区时间变化。
@@ -28,9 +28,9 @@
 其他支持 Chromium MV3 与自定义新标签页的桌面浏览器可以尝试对应浏览器的扩展管理页；兼容性因版本而异。不要删除安装目录。
 
 ## 安装（安卓，推荐 Via）
-- 推荐使用本项目 [GitHub Pages 主页](https://hakukara233.github.io/LittleDogBrowser/)（待 Pages 部署成功后生效），在 Via 设置 → 通用/常规 → 主页 → 网页中填写该网址。
+- 推荐使用本项目 [GitHub Pages 主页](https://hakukara233.github.io/LittleDogBrowser/)（已上线），在 Via 设置 → 通用/常规 → 主页 → 网页中填写该网址。
 - 离线备用：下载 `LittleDogBrowser-Via.html`，用文件管理器“打开方式”选择 Via，再复制实际打开的地址设为主页。新版 Android 可能限制直接访问下载目录的 file:// 地址；遇到 ERR_ACCESS_DENIED 可改用 HTTPS 主页。
-- 手机版省去了大时钟，保留搜索、收藏、节日主题和艾玛。
+- 手机版省去了大时钟，保留搜索、收藏、节日主题和艾玛。离线 HTML 与 HTTPS 主页使用不同的本地存储空间，切换后需要重新添加收藏。
 
 ## 隐私与网络
 收藏在本地存储，不会自动上传；默认网站图标会向用户自己添加的网址发送图标请求，设置自定义符号可避免该请求。搜索会跳转到所选搜索引擎。主页资源无需额外账户。离线 HTML 自包含插画等资源。

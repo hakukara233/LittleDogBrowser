@@ -9,4 +9,4 @@
 - 浏览器页面异常：0。
 - 安装包 SHA-256 与 Windows 实际测试包完全一致（见 SHA256SUMS.txt）。
 
-**尚未验证**：真实 Android Via 设备安装、Chrome 等其他浏览器版本。GitHub Pages 上线后还需确认 HTTPS 地址能打开。
+**尚未验证**：真实 Android Via 设备安装、Chrome 等其他浏览器版本。GitHub Pages 已上线并验证 HTTP 200，网页字节与发布的 index.html 完全一致；公开仓库重新克隆后，全部 36 张插画和三份安装文件校验通过。

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "小笨狗浏览器 · Ema",
+  "version": "1.5.0",
+  "description": "《魔法少女的魔女审判》同人主题新标签页，艾玛陪伴、快捷收藏、日常与节日彩蛋，无额外扩展权限。",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}

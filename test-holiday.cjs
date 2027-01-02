@@ -17,6 +17,7 @@ const cases=[
  ['2027-01-02T00:00:00+08:00',null,'sleep'],
  ['2027-01-02T07:00:00+08:00',null,'brushing'],
  ['2027-01-02T14:30:00+08:00',null,'working'],
+ ['2027-01-02T19:48:00+08:00',null,'teaTime'],
  ['2027-01-02T22:00:00+08:00',null,'evening'],
  ['2027-02-06T00:00:00+08:00','springfestival','springfestival'],
  ['2027-02-06T23:59:59+08:00','springfestival','springfestival'],

@@ -10,7 +10,7 @@
 
 - [电脑扩展 ZIP，直接下载](LittleDogBrowser-Edge.zip?raw=true)
 - [安卓离线 HTML，直接下载](LittleDogBrowser-Via.html?raw=true)
-- [电脑与手机完整安装合集，直接下载](LittleDogBrowser-ReadyToUse-v1.5.1.zip?raw=true)
+- [电脑与手机完整安装合集，直接下载](LittleDogBrowser-ReadyToUse-v1.5.2.zip?raw=true)
 
 ## 特色
 - 36 张不同状态的艾玛插画，按东八区时间变化。
@@ -28,8 +28,8 @@
 其他支持 Chromium MV3 与自定义新标签页的桌面浏览器可以尝试对应浏览器的扩展管理页；兼容性因版本而异。不要删除安装目录。
 
 ## 安装（安卓，推荐 Via）
-- 推荐使用本项目 [GitHub Pages 主页](https://hakukara233.github.io/LittleDogBrowser/)（已上线），在 Via 设置 → 通用/常规 → 主页 → 网页中填写该网址。
-- 离线备用：下载 `LittleDogBrowser-Via.html`，用文件管理器“打开方式”选择 Via，再复制实际打开的地址设为主页。新版 Android 可能限制直接访问下载目录的 file:// 地址；遇到 ERR_ACCESS_DENIED 可改用 HTTPS 主页。
+- 下载 `LittleDogBrowser-Via.html`，在支持自定义本地 HTML 主页的浏览器中打开或导入，再设为主页（安卓推荐 Via）。
+- 新版 Android 可能限制直接访问下载目录的 file:// 地址；遇到 ERR_ACCESS_DENIED，请使用浏览器支持的本地导入方式，或自行部署 HTML 到 HTTPS 静态主页后使用该地址。
 - 手机版省去了大时钟，保留搜索、收藏、节日主题和艾玛。离线 HTML 与 HTTPS 主页使用不同的本地存储空间，切换后需要重新添加收藏。
 
 ## 隐私与网络
